@@ -1,0 +1,4 @@
+services:
+  legacy:
+    image: traefik/whoami:latest
+    expose: ["80"]
